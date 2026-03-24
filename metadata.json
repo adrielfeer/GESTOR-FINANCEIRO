@@ -1,0 +1,5 @@
+{
+  "name": "Valora Finance",
+  "description": "Um dashboard financeiro moderno e intuitivo para controle de gastos, receitas e metas.",
+  "requestFramePermissions": ["microphone"]
+}
